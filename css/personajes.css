@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:linear-gradient(
+        to bottom,
+        #fff5d6,
+        #ffffff,
+        #e8f5e9
+    );
+}
+
+header{
+    text-align:center;
+    padding:25px;
+
+    background:linear-gradient(
+        90deg,
+        #c1121f,
+        #fcbf49,
+        #2d6a4f
+    );
+
+    color:white;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header h2{
+    margin-top:8px;
+    font-weight:400;
+}
+
+.personajes{
+    width:90%;
+    max-width:1000px;
+
+    margin:30px auto;
+
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.tarjeta{
+    width:350px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+
+    text-align:center;
+}
+
+.tarjeta img{
+    width:100%;
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin-bottom:15px;
+}
+
+.tarjeta h2{
+    color:#c1121f;
+    margin-bottom:10px;
+}
+
+.tarjeta p{
+    text-align:justify;
+    line-height:1.7;
+}
+
+nav{
+    width:75%;
+    max-width:800px;
+
+    margin:20px auto;
+
+    background:#c1121f;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+
+    padding:10px 18px;
+    border-radius:10px;
+}
+
+nav a:hover{
+    background:#fcbf49;
+    color:black;
+}
+
+footer{
+    background:#2d6a4f;
+    color:white;
+    text-align:center;
+    padding:15px;
+}

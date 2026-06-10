@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#fff8e7;
+}
+
+header{
+    text-align:center;
+    padding:25px;
+    background:linear-gradient(90deg,#c1121f,#fcbf49,#2d6a4f);
+    color:white;
+}
+
+.formulario{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+}
+
+form{
+    background:white;
+    padding:20px;
+    margin-bottom:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+form h2{
+    text-align:center;
+    color:#c1121f;
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+textarea{
+    height:90px;
+    resize:none;
+}
+
+form img{
+    width:100%;
+    max-height:250px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+nav{
+    width:75%;
+    max-width:800px;
+    margin:20px auto;
+    background:#c1121f;
+    padding:15px;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    background:#2d6a4f;
+    color:white;
+    text-align:center;
+    padding:15px;
+}

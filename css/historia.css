@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:linear-gradient(
+        to bottom,
+        #f5e6c8,
+        #fffaf0,
+        #f5e6c8
+    );
+    color:#333;
+}
+
+header{
+    text-align:center;
+    padding:25px;
+
+    background:linear-gradient(
+        90deg,
+        #8b4513,
+        #c68c53,
+        #8b4513
+    );
+
+    color:white;
+}
+
+header h1{
+    font-size:42px;
+    text-shadow:2px 2px 4px black;
+}
+
+header h2{
+    margin-top:8px;
+    font-size:22px;
+    font-weight:400;
+}
+
+header p{
+    margin-top:8px;
+}
+
+.historia{
+    width:75%;
+    max-width:800px;
+
+    margin:25px auto;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.historia img{
+    width:100%;
+    max-height:350px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+}
+
+.historia h2{
+    text-align:center;
+    color:#8b4513;
+
+    margin-bottom:15px;
+
+    font-size:30px;
+}
+
+.historia p{
+    text-align:justify;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+nav{
+    width:75%;
+    max-width:800px;
+
+    margin:20px auto 30px;
+
+    background:#8b4513;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+
+    padding:10px 18px;
+    border-radius:10px;
+
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#e9c46a;
+    color:black;
+}
+
+footer{
+    background:#8b4513;
+    color:white;
+
+    text-align:center;
+    padding:15px;
+}
